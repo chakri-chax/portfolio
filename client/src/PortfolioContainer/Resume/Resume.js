@@ -140,7 +140,7 @@ const Resume = (props) => {
     },
     {
       category: "Cross-Chain & Security",
-      skills: ["Bridges & Relayers", "HTLC / Atomic Swaps", "ECDSA", "Replay Protection", "RBAC", "Auditing", "Gas Optimization"],
+      skills: ["Bridges & Relayers", "HTLC / Atomic Swaps", "ECDSA", "Replay Protection", "RBAC", "Security Reviews", "Gas Optimization"],
     },
     {
       category: "Oracles & Verification",

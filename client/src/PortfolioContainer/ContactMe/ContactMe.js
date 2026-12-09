@@ -7,6 +7,7 @@ import imgBack from "../../../src/images/im4.jpg";
 import load1 from "../../../src/images/load2.gif";
 import ScreenHeading from "../../utilities/ScreenHeading/ScreenHeading";
 import ScrollService from "../../utilities/ScrollService";
+import { SocialIconLinks } from "../../utilities/socials";
 import Animations from "../../utilities/Animations";
 import Footer from "../Footer/Footer";
 import "./ContactMe.css";
@@ -72,21 +73,7 @@ export default function ContactMe(props) {
           <h2 className="title">
             <Typical loop={Infinity} steps={["Get in Touch \ud83e\udd1d", 1000]} />
           </h2>{" "}
-          <a href="https://web.facebook.com/chakri.dammu.9">
-            <i className="fa fa-facebook-square" />
-          </a>
-          <a href="https://www.linkedin.com/in/d-l-chakravarthi-440a7a219/">
-            <i className="fa fa-linkedin-square" />
-          </a>
-          <a href="https://www.instagram.com/chakri_chax/">
-            <i className="fa fa-instagram" />
-          </a>
-          <a href="https://www.youtube.com/@chakri1570/videos">
-            <i className="fa fa-youtube-square" />
-          </a>
-          <a href="https://twitter.com/chax_chakri">
-            <i className="fa fa-twitter" />
-          </a>
+          <SocialIconLinks />
         </div>
         <div className="back-form">
           <div className="img-back">

@@ -1,6 +1,7 @@
 import React from "react";
 import Typical from "react-typical";
 import ScrollService from "../../../utilities/ScrollService";
+import { SocialIconLinks } from "../../../utilities/socials";
 import "./Profile.css";
 
 export default function Profile() {
@@ -10,21 +11,7 @@ export default function Profile() {
         <div className="profile-details">
           <div className="colz">
             <div className="colz-icon">
-              <a href="https://web.facebook.com/chakri_chax">
-                <i className="fa fa-facebook-square" />
-              </a>
-              <a href="https://www.github.com/chakri-chax/">
-                <i className="fa fa-github" />
-              </a>
-              <a href="https://www.instagram.com/chakri_chax">
-                <i className="fa fa-instagram" />
-              </a>
-              <a href="https://www.youtube.com/@chakri1570/videos">
-                <i className="fa fa-youtube-square" />
-              </a>
-              <a href="https://twitter.com/chax_chakri">
-                <i className="fa fa-twitter" />
-              </a>
+              <SocialIconLinks />
             </div>
           </div>
           <div className="profile-details-name">
