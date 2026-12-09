@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Poppins, Helvetica, Arial, sans-serif">
+  <title>CoreDAO mainnet validator node setup</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#ff5823"/>
+    </marker>
+  </defs>
+  <rect width="600" height="380" rx="14" fill="#f7f8fb"/>
+  <text x="300" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2235">CoreDAO Mainnet Validator</text>
+
+  <!-- AWS boundary -->
+  <rect x="24" y="56" width="400" height="262" rx="12" fill="#fff" stroke="#1f2235" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="40" y="78" font-size="12" font-weight="700" fill="#1f2235">AWS EC2 · Ubuntu Linux</text>
+
+  <!-- hardening strip -->
+  <rect x="44" y="92" width="170" height="34" rx="8" fill="#e6f8f6"/>
+  <text x="129" y="114" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2235">UFW firewall rules</text>
+  <rect x="234" y="92" width="170" height="34" rx="8" fill="#e6f8f6"/>
+  <text x="319" y="114" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2235">systemd auto-restart</text>
+
+  <!-- node -->
+  <rect x="44" y="146" width="170" height="70" rx="10" fill="#1f2235"/>
+  <text x="129" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Geth Full Node</text>
+  <text x="129" y="193" text-anchor="middle" font-size="10.5" fill="#cfd3e0">pruned snapshot sync</text>
+
+  <line x1="216" y1="181" x2="230" y2="181" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="234" y="146" width="170" height="70" rx="10" fill="#ff5823"/>
+  <text x="319" y="173" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Validator</text>
+  <text x="319" y="193" text-anchor="middle" font-size="10.5" fill="#fff">consensus account config</text>
+
+  <!-- health checks -->
+  <rect x="44" y="236" width="360" height="64" rx="10" fill="#fff" stroke="#0cbfae" stroke-width="2"/>
+  <text x="224" y="258" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2235">JSON-RPC health checks</text>
+  <text x="224" y="280" text-anchor="middle" font-size="11" fill="#4a5068">sync status · peer count · validator registration</text>
+  <line x1="129" y1="218" x2="129" y2="232" stroke="#0cbfae" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="319" y1="218" x2="319" y2="232" stroke="#0cbfae" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- network -->
+  <line x1="406" y1="181" x2="452" y2="181" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+  <circle cx="512" cy="181" r="56" fill="#1f2235"/>
+  <text x="512" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CoreDAO</text>
+  <text x="512" y="195" text-anchor="middle" font-size="11" fill="#cfd3e0">mainnet peers</text>
+
+  <rect x="110" y="334" width="380" height="30" rx="15" fill="#e6f8f6"/>
+  <text x="300" y="354" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2235">AWS EC2 · Geth · Linux · systemd · UFW · JSON-RPC</text>
+</svg>

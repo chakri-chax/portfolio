@@ -1,21 +1,20 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faFacebookF,
   faLinkedinIn,
   faGithub,
-  faInstagram,
+  faTelegramPlane,
+  faTwitter,
+  faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
 import "./Footer.css";
 
 const SOCIALS = [
-  { icon: faFacebookF, link: "https://web.facebook.com/chakri.dammu.9" },
-  {
-    icon: faLinkedinIn,
-    link: "https://www.linkedin.com/in/d-l-chakravarthi-440a7a219/",
-  },
-  { icon: faGithub, link: "https://www.github.com/chakri-chax/" },
-  { icon: faInstagram, link: "https://www.instagram.com/chakri_chax/" },
+  { icon: faLinkedinIn, link: "https://www.linkedin.com/in/c4chakri/", label: "LinkedIn" },
+  { icon: faGithub, link: "https://github.com/chakri-chax/", label: "GitHub" },
+  { icon: faTelegramPlane, link: "https://t.me/c4Chackri", label: "Telegram" },
+  { icon: faTwitter, link: "https://twitter.com/chax_chakri", label: "X (Twitter)" },
+  { icon: faYoutube, link: "https://youtube.com/playlist?list=PLUpNhYgCNWZA", label: "YouTube" },
 ];
 
 export default function Footer() {
@@ -34,6 +33,7 @@ export default function Footer() {
               key={index}
               href={social.link}
               target="_blank"
+              aria-label={social.label}
             >
               <FontAwesomeIcon className="social-icon" icon={social.icon} />
             </a>

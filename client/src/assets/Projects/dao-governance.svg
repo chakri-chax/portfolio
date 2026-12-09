@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Poppins, Helvetica, Arial, sans-serif">
+  <title>DAO governance and treasury architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#ff5823"/>
+    </marker>
+  </defs>
+  <rect width="600" height="380" rx="14" fill="#f7f8fb"/>
+  <text x="300" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2235">DAO Governance &amp; Treasury</text>
+
+  <!-- top row -->
+  <rect x="24" y="62" width="150" height="62" rx="10" fill="#1f2235"/>
+  <text x="99" y="88" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Token Lock</text>
+  <text x="99" y="107" text-anchor="middle" font-size="10.5" fill="#cfd3e0">lock duration × amount</text>
+
+  <rect x="225" y="62" width="150" height="62" rx="10" fill="#1f2235"/>
+  <text x="300" y="88" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Voting Power</text>
+  <text x="300" y="107" text-anchor="middle" font-size="10.5" fill="#cfd3e0">lock-weighted · delegation</text>
+
+  <rect x="426" y="62" width="150" height="62" rx="10" fill="#1f2235"/>
+  <text x="501" y="88" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Proposals</text>
+  <text x="501" y="107" text-anchor="middle" font-size="10.5" fill="#cfd3e0">create · discuss · vote</text>
+
+  <line x1="176" y1="93" x2="221" y2="93" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="377" y1="93" x2="422" y2="93" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- lifecycle -->
+  <rect x="24" y="158" width="552" height="70" rx="10" fill="#fff" stroke="#0cbfae" stroke-width="2"/>
+  <text x="300" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2235">Proposal lifecycle</text>
+  <g font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2235">
+    <rect x="44" y="192" width="84" height="26" rx="13" fill="#e6f8f6"/><text x="86" y="209">Create</text>
+    <rect x="150" y="192" width="84" height="26" rx="13" fill="#e6f8f6"/><text x="192" y="209">Vote</text>
+    <rect x="256" y="192" width="84" height="26" rx="13" fill="#e6f8f6"/><text x="298" y="209">Approve</text>
+    <rect x="362" y="192" width="84" height="26" rx="13" fill="#e6f8f6"/><text x="404" y="209">Execute</text>
+    <rect x="468" y="192" width="88" height="26" rx="13" fill="#ffe9e1"/><text x="512" y="209">Veto</text>
+  </g>
+  <g stroke="#0cbfae" stroke-width="2" marker-end="url(#a)">
+    <line x1="129" y1="205" x2="147" y2="205"/>
+    <line x1="235" y1="205" x2="253" y2="205"/>
+    <line x1="341" y1="205" x2="359" y2="205"/>
+  </g>
+  <line x1="501" y1="126" x2="501" y2="154" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- bottom row -->
+  <line x1="404" y1="230" x2="404" y2="262" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="24" y="266" width="170" height="62" rx="10" fill="#1f2235"/>
+  <text x="109" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Vesting</text>
+  <text x="109" y="311" text-anchor="middle" font-size="10.5" fill="#cfd3e0">scheduled unlocks</text>
+
+  <rect x="215" y="266" width="170" height="62" rx="10" fill="#1f2235"/>
+  <text x="300" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Reward Distribution</text>
+  <text x="300" y="311" text-anchor="middle" font-size="10.5" fill="#cfd3e0">gas-optimized payouts</text>
+
+  <rect x="406" y="266" width="170" height="62" rx="10" fill="#ff5823"/>
+  <text x="491" y="292" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Treasury</text>
+  <text x="491" y="311" text-anchor="middle" font-size="10.5" fill="#fff">fund allocation · releases</text>
+
+  <line x1="404" y1="297" x2="389" y2="297" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="213" y1="297" x2="198" y2="297" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="150" y="342" width="300" height="26" rx="13" fill="#e6f8f6"/>
+  <text x="300" y="359" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2235">Guarded by multisig · RBAC · emergency pause</text>
+</svg>

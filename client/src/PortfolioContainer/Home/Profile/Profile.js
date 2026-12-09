@@ -10,20 +10,20 @@ export default function Profile() {
         <div className="profile-details">
           <div className="colz">
             <div className="colz-icon">
-              <a href="https://web.facebook.com/chakri_chax">
-                <i className="fa fa-facebook-square" />
+              <a href="https://www.linkedin.com/in/c4chakri/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i className="fa fa-linkedin-square" />
               </a>
-              <a href="https://www.github.com/chakri-chax/">
+              <a href="https://github.com/chakri-chax/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <i className="fa fa-github" />
               </a>
-              <a href="https://www.instagram.com/chakri_chax">
-                <i className="fa fa-instagram" />
+              <a href="https://t.me/c4Chackri" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                <i className="fa fa-telegram" />
               </a>
-              <a href="https://www.youtube.com/@chakri1570/videos">
-                <i className="fa fa-youtube-square" />
-              </a>
-              <a href="https://twitter.com/chax_chakri">
+              <a href="https://twitter.com/chax_chakri" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
                 <i className="fa fa-twitter" />
+              </a>
+              <a href="https://youtube.com/playlist?list=PLUpNhYgCNWZA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <i className="fa fa-youtube-square" />
               </a>
             </div>
           </div>
