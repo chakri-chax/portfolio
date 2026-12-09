@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Poppins, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Helvetica, Arial, sans-serif">
   <title>DAO governance and treasury architecture</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -19,7 +19,7 @@
 
   <rect x="426" y="62" width="150" height="62" rx="10" fill="#1f2235"/>
   <text x="501" y="88" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Proposals</text>
-  <text x="501" y="107" text-anchor="middle" font-size="10.5" fill="#cfd3e0">create · discuss · vote</text>
+  <text x="501" y="107" text-anchor="middle" font-size="10.5" fill="#cfd3e0">create · vote · execute</text>
 
   <line x1="176" y1="93" x2="221" y2="93" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>
   <line x1="377" y1="93" x2="422" y2="93" stroke="#ff5823" stroke-width="2.5" marker-end="url(#a)"/>

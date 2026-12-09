@@ -7,6 +7,7 @@ import imgBack from "../../../src/images/im4.jpg";
 import load1 from "../../../src/images/load2.gif";
 import ScreenHeading from "../../utilities/ScreenHeading/ScreenHeading";
 import ScrollService from "../../utilities/ScrollService";
+import { SocialIconLinks } from "../../utilities/socials";
 import Animations from "../../utilities/Animations";
 import Footer from "../Footer/Footer";
 import "./ContactMe.css";
@@ -72,21 +73,7 @@ export default function ContactMe(props) {
           <h2 className="title">
             <Typical loop={Infinity} steps={["Get in Touch \ud83e\udd1d", 1000]} />
           </h2>{" "}
-          <a href="https://www.linkedin.com/in/c4chakri/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <i className="fa fa-linkedin-square" />
-          </a>
-          <a href="https://github.com/chakri-chax/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <i className="fa fa-github" />
-          </a>
-          <a href="https://t.me/c4Chackri" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
-            <i className="fa fa-telegram" />
-          </a>
-          <a href="https://twitter.com/chax_chakri" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
-            <i className="fa fa-twitter" />
-          </a>
-          <a href="https://youtube.com/playlist?list=PLUpNhYgCNWZA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-            <i className="fa fa-youtube-square" />
-          </a>
+          <SocialIconLinks />
         </div>
         <div className="back-form">
           <div className="img-back">

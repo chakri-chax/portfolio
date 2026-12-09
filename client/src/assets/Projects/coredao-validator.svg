@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Poppins, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Helvetica, Arial, sans-serif">
   <title>CoreDAO mainnet validator node setup</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -10,7 +10,7 @@
 
   <!-- AWS boundary -->
   <rect x="24" y="56" width="400" height="262" rx="12" fill="#fff" stroke="#1f2235" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="40" y="78" font-size="12" font-weight="700" fill="#1f2235">AWS EC2 · Ubuntu Linux</text>
+  <text x="40" y="78" font-size="12" font-weight="700" fill="#1f2235">AWS EC2 · Linux</text>
 
   <!-- hardening strip -->
   <rect x="44" y="92" width="170" height="34" rx="8" fill="#e6f8f6"/>

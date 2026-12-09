@@ -47,7 +47,7 @@ const PROJECTS = [
     image: venomDaoImg,
     imageAlt: "Venom DAO protocol architecture diagram",
     description:
-      "Production DAO suite on the Venom blockchain with Governance, Treasury, FounderNFT, DeedNFT and CommissionDistribution contracts. Governance eligibility requires locking both a FounderNFT and a DeedNFT, and the treasury releases funds through interval-based commission distribution.",
+      "Production DAO suite on the Venom blockchain with Governance, Treasury, FounderNFT, DeedNFT and CommissionDistribution contracts. Governance eligibility requires locking both a FounderNFT and a DeedNFT. Approved proposals trigger treasury releases, and funds are distributed to members at fixed intervals.",
     highlights: {
       heading: "Key Features of Venom DAO",
       bullets: [
